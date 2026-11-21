@@ -1,0 +1,26 @@
+# Selenium 相關
+selenium==4.16.0
+webdriver-manager==4.0.1
+undetected-chromedriver==3.5.5
+
+# Excel 處理
+openpyxl==3.1.2
+
+# 報表解析與匯出
+beautifulsoup4==4.12.2
+lxml==4.9.3
+pandas==2.1.4
+
+# 終端機顏色輸出
+colorama==0.4.6
+
+# 圖像處理和 OCR（純 Python，無需 Tesseract）
+opencv-python==4.8.1.78
+ddddocr==1.4.11
+onnxruntime==1.16.3
+Pillow==10.1.0
+numpy==1.26.2
+requests==2.31.0
+
+# 打包工具 (用於 build.py)
+pyinstaller==6.3.0
